@@ -93,12 +93,12 @@
 <circle cx="811" cy="4" r="1" fill="#59636e"/>
 <circle cx="820" cy="4" r="1" fill="#59636e"/>
 <circle cx="829" cy="4" r="1" fill="#59636e"/>
-<text x="0" y="58" font-size="34" fill="#1f2328">63.9k</text>
+<text x="0" y="58" font-size="34" fill="#1f2328">65.2k</text>
 <text x="0" y="88" font-size="14" fill="#59636e">android app downloads</text>
-<text x="208" y="58" font-size="34" fill="#1f2328">28.4k</text>
+<text x="208" y="58" font-size="34" fill="#1f2328">29.1k</text>
 <text x="208" y="88" font-size="14" fill="#59636e">windows downloads</text>
 <text x="415" y="58" font-size="34" fill="#1f2328">1.5k</text>
 <text x="415" y="88" font-size="14" fill="#59636e">stars on asoft repos</text>
-<text x="622" y="58" font-size="34" fill="#1f2328">60</text>
+<text x="622" y="58" font-size="34" fill="#1f2328">61</text>
 <text x="622" y="88" font-size="14" fill="#59636e">days since first boot</text>
 </svg>
